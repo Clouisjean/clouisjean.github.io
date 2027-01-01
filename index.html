@@ -1,104 +1,1996 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <meta name="description" content="Portafolio profesional de Claudyson Louis Jean: operaciones TI, continuidad operacional, análisis de datos, Business Intelligence, finanzas y desarrollo web.">
-  <meta property="og:title" content="Claudyson Louis Jean | Portafolio">
-  <meta property="og:description" content="Tecnología, datos, finanzas y operaciones.">
-  <meta property="og:type" content="website">
-  <title>Claudyson Louis Jean | Portafolio profesional</title>
-  <style>
-    :root{--bg:#0b1220;--surface:#111c2e;--surface2:#16243a;--text:#edf3fb;--muted:#a9b8cc;--line:#263750;--accent:#68b5ff;--accent2:#8be0c2;--max:1080px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
-    .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.topbar{position:sticky;top:0;z-index:5;background:#0b1220ed;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
-    .nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.02em;color:var(--text)}.navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{font-size:.9rem;color:var(--muted)}
-    .hero{padding:92px 0 76px;background:radial-gradient(ellipse at 85% 10%,#1c4164 0,transparent 40%),linear-gradient(145deg,#101c30,#0b1220 65%)}
-    .eyebrow{color:var(--accent2);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.06;letter-spacing:-.045em;max-width:850px;margin:18px 0}.hero p{max-width:740px;color:var(--muted);font-size:1.12rem}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;padding:11px 18px;border-radius:9px;border:1px solid var(--line);font-weight:700}.btn.primary{background:var(--accent);color:#071321;border-color:var(--accent)}.btn.secondary{color:var(--text);background:#ffffff08}
-    .quick{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}.pill,.tag{border:1px solid var(--line);background:#ffffff08;color:#d7e4f4;border-radius:999px;padding:5px 11px;font-size:.82rem}
-    section{padding:70px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:28px}.section-head h2{font-size:clamp(1.7rem,4vw,2.35rem);margin:0 0 6px;letter-spacing:-.03em}.section-head p,.muted{color:var(--muted);margin:0}
-    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{padding:22px;border:1px solid var(--line);background:linear-gradient(160deg,var(--surface),#0e1828);border-radius:14px}.card h3{margin:0 0 5px;font-size:1.12rem}.meta{color:var(--accent2);font-size:.88rem;font-weight:650;margin-bottom:12px}.card p{color:var(--muted);margin:8px 0}.card ul{padding-left:20px;color:var(--muted);margin-bottom:0}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:16px}
-    .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.skillbox{padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}.skillbox h3{font-size:1rem;margin:0 0 8px}.skillbox p{margin:0;color:var(--muted);font-size:.94rem}
-    .timeline{display:grid;gap:14px}.timeline .card{border-left:3px solid var(--accent)}.contact{display:flex;gap:14px;flex-wrap:wrap}.contact a{display:inline-block;padding:12px 16px;border:1px solid var(--line);border-radius:9px}
-    footer{padding:28px 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
-    @media(max-width:760px){.nav{align-items:flex-start;padding:14px 0;flex-direction:column}.navlinks{gap:12px}.hero{padding:68px 0 58px}.grid,.skills{grid-template-columns:1fr}section{padding:54px 0}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description"
+content="Portafolio profesional de Claudyson Louis Jean: operaciones TI, análisis de datos, Business Intelligence, ciberseguridad, finanzas y automatización.">
+
+<meta name="theme-color" content="#10243a">
+
+<title>Claudyson Louis Jean | Portafolio Profesional</title>
+
+<style>
+
+/* =========================================
+   1. VARIABLES Y ESTILOS GENERALES
+========================================= */
+
+:root {
+    --navy: #10243a;
+    --navy2: #183b5b;
+    --blue: #2474b8;
+    --cyan: #4cb5c9;
+    --ink: #172536;
+    --muted: #607184;
+    --bg: #f4f7fb;
+    --white: #ffffff;
+    --line: #dce5ee;
+    --orange: #f7a52c;
+    --shadow: 0 18px 50px rgba(16,36,58,.10);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--white);
+    line-height: 1.65;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1160px, calc(100% - 44px));
+    margin: auto;
+}
+
+section {
+    padding: 82px 0;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 4px;
+}
+
+/* =========================================
+   2. NAVEGACIÓN
+========================================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background: rgba(255,255,255,.96);
+    backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid var(--line);
+}
+
+.nav-inner {
+    height: 72px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 24px;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: -.5px;
+    color: var(--navy);
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+
+    list-style: none;
+
+    font-size: .92rem;
+    color: #43566b;
+}
+
+.nav-links a:hover {
+    color: var(--blue);
+}
+
+.nav-cta {
+    background: var(--navy);
+    color: white !important;
+
+    padding: 10px 17px;
+    border-radius: 8px;
+}
+
+.menu {
+    display: none;
+
+    background: none;
+    border: 0;
+
+    font-size: 1.6rem;
+    color: var(--navy);
+
+    cursor: pointer;
+}
+
+/* =========================================
+   3. HERO
+========================================= */
+
+.hero {
+    background:
+        radial-gradient(
+            circle at 82% 20%,
+            rgba(76,181,201,.2),
+            transparent 28%
+        ),
+        linear-gradient(
+            125deg,
+            #10243a,
+            #173c5d 70%,
+            #20577a
+        );
+
+    color: white;
+
+    padding: 92px 0 82px;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.eyebrow {
+    color: #8ed8e5;
+
+    text-transform: uppercase;
+    letter-spacing: 2px;
+
+    font-size: .78rem;
+    font-weight: 800;
+
+    margin-bottom: 17px;
+}
+
+h1 {
+    font-size: clamp(2.5rem,5vw,4.35rem);
+    line-height: 1.08;
+    letter-spacing: -2px;
+
+    margin-bottom: 22px;
+    max-width: 720px;
+}
+
+h1 span {
+    color: #7bd2e0;
+}
+
+.hero p {
+    font-size: 1.12rem;
+    color: #d7e3ed;
+
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+.actions {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 13px 20px;
+    border-radius: 9px;
+
+    font-weight: 700;
+    border: 1px solid transparent;
+
+    transition: .2s;
+}
+
+.btn-primary {
+    background: white;
+    color: var(--navy);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.btn-outline {
+    border-color: rgba(255,255,255,.55);
+    color: white;
+}
+
+.btn-outline:hover {
+    background: rgba(255,255,255,.1);
+}
+
+/* PANEL HERO */
+
+.hero-panel {
+    border: 1px solid rgba(255,255,255,.2);
+    background: rgba(255,255,255,.08);
+
+    border-radius: 20px;
+    padding: 28px;
+
+    box-shadow: 0 24px 60px rgba(0,0,0,.12);
+}
+
+.monogram {
+    width: 86px;
+    height: 86px;
+
+    border-radius: 22px;
+
+    background: linear-gradient(
+        135deg,
+        #7bd2e0,
+        #2474b8
+    );
+
+    display: grid;
+    place-items: center;
+
+    color: #10243a;
+
+    font-size: 2rem;
+    font-weight: 900;
+
+    margin-bottom: 22px;
+}
+
+.hero-panel h2 {
+    font-size: 1.35rem;
+    margin-bottom: 8px;
+}
+
+.hero-panel > p {
+    font-size: .95rem;
+    margin-bottom: 20px;
+}
+
+.focus-list {
+    display: grid;
+    gap: 11px;
+}
+
+.focus-list div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #e6f0f7;
+    font-size: .93rem;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+
+    background: #7bd2e0;
+    border-radius: 50%;
+
+    flex: none;
+}
+
+/* =========================================
+   4. INDICADORES PROFESIONALES
+========================================= */
+
+.highlights {
+    background: white;
+    border-bottom: 1px solid var(--line);
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+
+    padding: 26px 0;
+    gap: 18px;
+}
+
+.highlight {
+    text-align: center;
+    border-right: 1px solid var(--line);
+}
+
+.highlight:last-child {
+    border: 0;
+}
+
+.highlight strong {
+    display: block;
+    color: var(--navy);
+    font-size: 1.12rem;
+}
+
+.highlight span {
+    font-size: .85rem;
+    color: var(--muted);
+}
+
+/* =========================================
+   5. TARJETAS ESTADÍSTICAS
+========================================= */
+
+.estadisticas {
+    background: #171b22;
+    padding: 35px 0;
+}
+
+.estadisticas-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 14px;
+}
+
+.stat-card {
+    background: #222730;
+
+    border: 1px solid #303640;
+    border-radius: 9px;
+
+    padding: 25px 15px;
+    min-height: 135px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--orange);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,.25);
+}
+
+.stat-num {
+    display: block;
+
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+
+    color: var(--orange);
+    margin-bottom: 6px;
+}
+
+.stat-card p {
+    color: #c3cad5;
+
+    font-size: 12px;
+    line-height: 1.5;
+
+    max-width: 220px;
+}
+
+/* =========================================
+   6. ENCABEZADOS DE SECCIONES
+========================================= */
+
+.section-head {
+    max-width: 720px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.kicker {
+    color: var(--blue);
+
+    text-transform: uppercase;
+    letter-spacing: 1.7px;
+
+    font-size: .75rem;
+    font-weight: 800;
+}
+
+.section-head h2 {
+    font-size: clamp(1.9rem,3vw,2.65rem);
+
+    color: var(--navy);
+    line-height: 1.2;
+
+    margin: 9px 0 12px;
+    letter-spacing: -.8px;
+}
+
+.section-head p {
+    color: var(--muted);
+}
+
+/* =========================================
+   7. SOBRE MÍ
+========================================= */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+
+    gap: 55px;
+    align-items: center;
+}
+
+.about-card {
+    background: linear-gradient(
+        145deg,
+        #eaf3fa,
+        #f7fafc
+    );
+
+    border: 1px solid var(--line);
+    border-radius: 18px;
+
+    padding: 32px;
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.about-card .big {
+    font-size: 4rem;
+    color: #b7d9e8;
+
+    font-weight: 900;
+    line-height: 1;
+}
+
+.about-card h3 {
+    color: var(--navy);
+    font-size: 1.4rem;
+}
+
+.about-card p {
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+.about-copy h2 {
+    font-size: 2rem;
+    color: var(--navy);
+
+    margin-bottom: 16px;
+}
+
+.about-copy p {
+    color: var(--muted);
+    margin-bottom: 14px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 9px;
+    margin-top: 23px;
+}
+
+.tag {
+    padding: 7px 12px;
+
+    background: #edf4fa;
+    color: #244e70;
+
+    border: 1px solid #d8e6f0;
+    border-radius: 7px;
+
+    font-size: .84rem;
+    font-weight: 650;
+}
+
+/* =========================================
+   8. ÁREAS PROFESIONALES
+========================================= */
+
+.areas {
+    background: var(--bg);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+
+    border: 1px solid var(--line);
+    border-radius: 15px;
+
+    padding: 27px;
+
+    transition: .25s;
+}
+
+.card:hover,
+.project:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.card-icon {
+    width: 46px;
+    height: 46px;
+
+    display: grid;
+    place-items: center;
+
+    background: #eaf4fb;
+    border-radius: 12px;
+
+    font-size: 1.35rem;
+    margin-bottom: 17px;
+}
+
+.card h3 {
+    color: var(--navy);
+    font-size: 1.18rem;
+
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: .94rem;
+}
+
+.card ul {
+    margin: 13px 0 0 18px;
+
+    color: #43566b;
+    font-size: .9rem;
+}
+
+/* =========================================
+   9. PROYECTOS
+========================================= */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 22px;
+}
+
+.project {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+
+    overflow: hidden;
+    background: white;
+
+    transition: .25s;
+}
+
+.project-top {
+    height: 9px;
+
+    background: linear-gradient(
+        90deg,
+        var(--blue),
+        var(--cyan)
+    );
+}
+
+.project-body {
+    padding: 25px;
+}
+
+.project-type {
+    font-size: .74rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    color: var(--blue);
+    font-weight: 800;
+}
+
+.project h3 {
+    font-size: 1.22rem;
+    color: var(--navy);
+
+    margin: 8px 0;
+}
+
+.project p {
+    color: var(--muted);
+    font-size: .93rem;
+}
+
+.project .tags {
+    margin-top: 17px;
+}
+
+.status {
+    display: inline-block;
+
+    margin-top: 17px;
+    padding: 5px 9px;
+
+    font-size: .78rem;
+
+    color: #5d6875;
+    background: #f0f3f6;
+
+    border-radius: 6px;
+}
+
+/* =========================================
+   10. EXPERIENCIA
+========================================= */
+
+.experience {
+    background: var(--bg);
+}
+
+.timeline {
+    max-width: 850px;
+    margin: auto;
+
+    display: grid;
+    gap: 20px;
+}
+
+.timeline-item {
+    background: white;
+
+    border: 1px solid var(--line);
+    border-radius: 14px;
+
+    padding: 25px 28px;
+
+    display: grid;
+    grid-template-columns: 175px minmax(0,1fr);
+
+    gap: 25px;
+}
+
+.date {
+    font-weight: 800;
+    color: var(--blue);
+    font-size: .9rem;
+}
+
+.timeline-item h3 {
+    color: var(--navy);
+    font-size: 1.15rem;
+}
+
+.company {
+    font-weight: 650;
+    color: #43566b;
+
+    margin: 3px 0 9px;
+}
+
+.timeline-item p,
+.timeline-item li {
+    color: var(--muted);
+    font-size: .92rem;
+}
+
+.timeline-item ul {
+    margin: 8px 0 0 18px;
+}
+
+/* =========================================
+   11. FORMACIÓN
+========================================= */
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 16px;
+}
+
+.edu {
+    padding: 22px;
+
+    border: 1px solid var(--line);
+    border-radius: 12px;
+
+    transition: .3s;
+}
+
+.edu:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.edu h3 {
+    color: var(--navy);
+    font-size: 1rem;
+}
+
+.edu p {
+    color: var(--muted);
+    font-size: .9rem;
+
+    margin-top: 5px;
+}
+
+/* =========================================
+   12. CONTACTO
+========================================= */
+
+.contact {
+    background: linear-gradient(
+        125deg,
+        #10243a,
+        #1b4d70
+    );
+
+    color: white;
+}
+
+.contact-inner {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+
+    gap: 50px;
+    align-items: center;
+}
+
+.contact h2 {
+    font-size: 2.4rem;
+    line-height: 1.15;
+
+    margin: 10px 0 15px;
+}
+
+.contact p {
+    color: #d2e0eb;
+}
+
+.contact-links {
+    display: grid;
+    gap: 13px;
+
+    margin-top: 24px;
+}
+
+.contact-links a {
+    color: white;
+
+    border-bottom: 1px solid rgba(255,255,255,.2);
+    padding-bottom: 10px;
+
+    overflow-wrap: anywhere;
+}
+
+.contact-note {
+    background: rgba(255,255,255,.08);
+
+    border: 1px solid rgba(255,255,255,.17);
+    border-radius: 16px;
+
+    padding: 28px;
+}
+
+.contact-note h3 {
+    margin-bottom: 10px;
+}
+
+.contact-note p {
+    font-size: .94rem;
+    margin-bottom: 18px;
+}
+
+/* =========================================
+   13. FOOTER
+========================================= */
+
+footer {
+    background: #0b1b2b;
+    color: #aebdca;
+
+    padding: 24px 0;
+    font-size: .85rem;
+}
+
+.footer-inner {
+    display: flex;
+    center-content: space-between;
+
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* =========================================
+   14. RESPONSIVE TABLETS
+========================================= */
+
+@media (max-width: 850px) {
+
+    .hero-grid,
+    .about-grid,
+    .contact-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-panel {
+        max-width: 600px;
+    }
+
+    .about-card {
+        min-height: 220px;
+    }
+
+    .highlight-grid,
+    .estadisticas-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .highlight:nth-child(2) {
+        border: 0;
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 7px;
+    }
+
+}
+
+/* =========================================
+   15. RESPONSIVE MÓVILES
+========================================= */
+
+@media (max-width: 650px) {
+
+    .nav-inner {
+        height: 64px;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+
+        background: white;
+        padding: 18px 24px;
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        border-bottom: 1px solid var(--line);
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .cards,
+    .projects-grid,
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 62px 0;
+    }
+
+    .highlight-grid {
+        gap: 14px;
+    }
+
+    .highlight {
+        padding: 4px;
+    }
+
+    .container {
+        width: min(1160px,calc(100% - 32px));
+    }
+
+    h1 {
+        letter-spacing: -1px;
+    }
+
+    .contact h2 {
+        font-size: 2rem;
+    }
+
+}
+
+/* =========================================
+   16. ESTADÍSTICAS EN MÓVILES
+========================================= */
+
+@media (max-width: 480px) {
+
+    .estadisticas {
+        padding: 25px 0;
+    }
+
+    .estadisticas-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 18px 10px;
+        min-height: 120px;
+    }
+
+    .stat-num {
+        font-size: 28px;
+    }
+
+    .stat-card p {
+        font-size: 11px;
+    }
+
+}
+
+/* =========================================
+   17. ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+
+}
+
+</style>
+
 </head>
+
 <body>
-  <header class="topbar"><div class="wrap nav">
-    <a class="brand" href="#inicio">CLJ<span style="color:var(--accent)">.</span></a>
-    <nav class="navlinks" aria-label="Navegación principal">
-      <a href="#perfil">Perfil</a><a href="#experiencia">Experiencia</a><a href="#proyectos">Proyectos</a><a href="#formacion">Formación</a><a href="#contacto">Contacto</a>
-    </nav>
-  </div></header>
-  <main>
-    <section class="hero" id="inicio" style="border:0">
-      <div class="wrap">
-        <div class="eyebrow">Portafolio profesional · Santiago, Chile</div>
-        <h1>Claudyson Louis Jean</h1>
-        <p>Ingeniero en Administración de Empresas, mención Gestión en Finanzas. Integro experiencia en operaciones tecnológicas y análisis de datos con formación en finanzas, Business Intelligence, desarrollo Python y ciberseguridad.</p>
-        <div class="actions">
-          <a class="btn primary" href="#proyectos">Ver proyectos</a>
-          <a class="btn secondary" href="https://www.linkedin.com/in/claudyson" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a class="btn secondary" href="https://github.com/Clouisjean" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+<!-- =========================================
+     NAVEGACIÓN
+========================================= -->
+
+<nav>
+
+<div class="container nav-inner">
+
+    <a class="logo" href="#inicio">
+        CLAUDYSON
+    </a>
+
+    <button
+        class="menu"
+        id="menuBtn"
+        type="button"
+        aria-label="Abrir menú"
+        aria-controls="navLinks"
+        aria-expanded="false">
+        ☰
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+
+        <li>
+            <a href="#sobre-mi">Sobre mí</a>
+        </li>
+
+        <li>
+            <a href="#areas">Áreas</a>
+        </li>
+
+        <li>
+            <a href="#proyectos">Proyectos</a>
+        </li>
+
+        <li>
+            <a href="#experiencia">Experiencia</a>
+        </li>
+
+        <li>
+            <a href="#formacion">Formación</a>
+        </li>
+
+        <li>
+            <a class="nav-cta" href="#contacto">
+                Contacto
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+</nav>
+
+<main>
+
+<!-- =========================================
+     PRESENTACIÓN PRINCIPAL
+========================================= -->
+
+<section class="hero" id="inicio">
+
+<div class="container hero-grid">
+
+    <div>
+
+        <div class="eyebrow">
+            Portafolio profesional
         </div>
-        <div class="quick"><span class="pill">Operaciones TI</span><span class="pill">Continuidad operacional</span><span class="pill">Análisis de datos</span><span class="pill">Business Intelligence</span><span class="pill">Finanzas</span><span class="pill">Ciberseguridad</span></div>
-      </div>
-    </section>
 
-    <section id="perfil"><div class="wrap">
-      <div class="section-head"><h2>Perfil profesional</h2><p>Tecnología, información y procesos orientados al negocio.</p></div>
-      <p class="muted" style="max-width:850px">Cuento con experiencia en monitoreo de plataformas críticas de compensación transaccional, seguimiento y análisis de incidentes, coordinación con equipos internos y proveedores, respaldos operacionales y elaboración de reportes. También he participado en actividades de análisis de datos, consultas SQL, dashboards y documentación de casos de uso de Looker. Complemento esta trayectoria con formación de máster en Finanzas y Dirección Financiera y en Business Intelligence y Big Data Analytics.</p>
-      <div class="skills" style="margin-top:24px">
-        <article class="skillbox"><h3>Operaciones y continuidad</h3><p>Monitoreo, gestión de incidentes, escalamiento, documentación, respaldos y coordinación operacional.</p></article>
-        <article class="skillbox"><h3>Datos y BI</h3><p>SQL, Excel, Power BI, Looker, Tableau, Python y análisis de información.</p></article>
-        <article class="skillbox"><h3>Finanzas y tecnología</h3><p>Análisis financiero, visualización, automatización y desarrollo de aplicaciones web.</p></article>
-      </div>
-    </div></section>
+        <h1>
+            Datos, tecnología y procesos
+            para generar
+            <span>valor real.</span>
+        </h1>
 
-    <section id="experiencia"><div class="wrap">
-      <div class="section-head"><h2>Experiencia profesional</h2><p>Experiencia laboral presentada de forma separada de los proyectos personales.</p></div>
-      <div class="timeline">
-        <article class="card"><h3>Operador de Sistemas · CCA S.A.</h3><div class="meta">Julio 2023 – Octubre 2026</div><ul><li>Monitoreo de plataformas críticas asociadas a procesos de compensación transaccional.</li><li>Seguimiento y análisis de incidentes recurrentes, coordinación de contención y escalamiento con áreas internas y proveedores.</li><li>Elaboración de reportes e indicadores operacionales y documentación de procedimientos.</li><li>Ejecución, control y almacenamiento de respaldos para apoyar la continuidad operacional.</li></ul></article>
-        <article class="card"><h3>Analista de Datos Junior · Falabella Tecnología Corporativa</h3><div class="meta">Enero 2023 – Marzo 2023</div><ul><li>Apoyo en dashboards, consultas SQL, visualización y elaboración de reportes.</li><li>Documentación de casos de uso de Looker y organización de actividades de análisis.</li></ul></article>
-        <article class="card"><h3>Electricista Coordinador · JCA Ingeniería Eléctrica Ltda.</h3><div class="meta">Noviembre 2020 – Diciembre 2022</div><ul><li>Coordinación de equipos y contratistas y seguimiento de actividades de proyectos.</li><li>Apoyo en estimación de materiales y supervisión de trabajos con foco en seguridad.</li></ul></article>
-      </div>
-    </div></section>
+        <p>
+            Ingeniero en Administración de Empresas,
+            con formación en finanzas,
+            Business Intelligence y ciberseguridad.
 
-    <section id="proyectos"><div class="wrap">
-      <div class="section-head"><h2>Proyectos y desarrollo</h2><p>Proyectos personales y repositorios de aprendizaje. Las funcionalidades se describen según el código disponible.</p></div>
-      <div class="grid">
-        <article class="card"><div class="eyebrow">Proyecto personal · Python</div><h3>Barcode Pro</h3><p>Aplicación web para gestión de productos e inventario con operaciones CRUD, persistencia SQLite, generación de códigos Code 128 y QR, y exportación CSV.</p><div class="tags"><span class="tag">Flask</span><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">JavaScript</span></div><p><a href="https://github.com/Clouisjean/barcode-pro" target="_blank" rel="noopener noreferrer">Ver repositorio ↗</a></p></article>
-        <article class="card"><div class="eyebrow">Desarrollo web · Repositorio privado</div><h3>Fanawes</h3><p>Aplicación de comercio electrónico en desarrollo con catálogo, carrito, checkout, administración e integraciones de servicios externos. Código privado; no disponible para revisión pública.</p><div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Supabase</span></div></article>
-        <article class="card"><div class="eyebrow">Desarrollo web · Repositorio privado</div><h3>NovaTech Store</h3><p>Proyecto de tienda online con páginas de productos, carrito, rutas API y estructura de integración con servicios de pago y base de datos.</p><div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Turso</span></div></article>
-        <article class="card"><div class="eyebrow">Formación</div><h3>Full Stack Python</h3><p>Repositorio destinado a organizar ejercicios y prácticas de formación. Se irá ampliando con código y documentación de cada ejercicio.</p><div class="tags"><span class="tag">Python</span><span class="tag">Desarrollo web</span><span class="tag">Git</span></div><p><a href="https://github.com/Clouisjean/Full_Stack_Python" target="_blank" rel="noopener noreferrer">Ver repositorio ↗</a></p></article>
-      </div>
-    </div></section>
+            Integro análisis de datos,
+            continuidad operacional y automatización
+            para apoyar decisiones y mejorar procesos.
+        </p>
 
-    <section id="formacion"><div class="wrap">
-      <div class="section-head"><h2>Formación y certificaciones</h2><p>Formación académica y credenciales completadas.</p></div>
-      <div class="grid">
-        <article class="card"><h3>Máster en Finanzas y Dirección Financiera</h3><div class="meta">EUDE Business School · 2024–2025</div></article>
-        <article class="card"><h3>Máster en Business Intelligence y Big Data Analytics</h3><div class="meta">EUDE Business School · 2024–2025</div></article>
-        <article class="card"><h3>Ingeniería en Administración de Empresas, mención Gestión en Finanzas</h3><div class="meta">Universidad Diego Portales · 2020–2023</div></article>
-        <article class="card"><h3>Diplomado en Ciberseguridad y Ciberdefensa</h3><div class="meta">Universidad Autónoma de Chile</div></article>
-        <article class="card"><h3>Diplomado en Python and Data Science</h3><div class="meta">Universidad Autónoma de Chile</div></article>
-        <article class="card"><h3>Bootcamp Full Stack Python</h3><div class="meta">Talento Digital para Chile</div></article>
-      </div>
-      <div class="tags" style="margin-top:20px"><span class="tag">Google Cybersecurity Professional Certificate · 2026</span><span class="tag">Google AI Essentials · 2026</span><span class="tag">Google Prompting Essentials · 2026</span><span class="tag">Excel</span><span class="tag">Analista de Datos</span><span class="tag">Analista Financiero</span></div>
-      <p class="muted" style="margin-top:18px">Idiomas: criollo haitiano (nativo), francés (avanzado), español (intermedio) e inglés (intermedio).</p>
-    </div></section>
+        <div class="actions">
 
-    <section id="contacto"><div class="wrap">
-      <div class="section-head"><h2>Contacto</h2><p>Abierto a oportunidades de nivel analista, junior o trainee en tecnología, datos, BI, finanzas, operaciones y riesgo.</p></div>
-      <div class="contact"><a href="mailto:cladjys@gmail.com"> cladjys@gmail.com ↗</a><a href="https://www.linkedin.com/in/claudyson" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/Clouisjean" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-    </div></section>
-  </main>
-  <footer><div class="wrap">© <span id="year">2026</span> Claudyson Louis Jean · Portafolio profesional</div></footer>
-  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+            <a class="btn btn-primary" href="#proyectos">
+                Explorar proyectos
+            </a>
+
+            <a class="btn btn-outline" href="#contacto">
+                Conversemos
+            </a>
+
+        </div>
+
+    </div>
+
+    <aside class="hero-panel">
+
+        <div class="monogram">
+            CLJ
+        </div>
+
+        <h2>
+            Claudyson Louis Jean
+        </h2>
+
+        <p>
+            Analista de operaciones TI ·
+            Datos &amp; BI ·
+            Ciberseguridad ·
+            Finanzas
+        </p>
+
+        <div class="focus-list">
+
+            <div>
+                <span class="dot"></span>
+                Continuidad operacional y gestión de incidentes
+            </div>
+
+            <div>
+                <span class="dot"></span>
+                Análisis, visualización y calidad de datos
+            </div>
+
+            <div>
+                <span class="dot"></span>
+                Riesgo tecnológico y seguridad
+            </div>
+
+            <div>
+                <span class="dot"></span>
+                Optimización y automatización de procesos
+            </div>
+
+        </div>
+
+    </aside>
+
+</div>
+
+</section>
+
+<!-- =========================================
+     INDICADORES DE PERFIL
+========================================= -->
+
+<div class="highlights">
+
+<div class="container highlight-grid">
+
+    <div class="highlight">
+        <strong>Desde 2023</strong>
+        <span>Experiencia en operaciones TI</span>
+    </div>
+
+    <div class="highlight">
+        <strong>4 áreas</strong>
+        <span>Enfoque profesional</span>
+    </div>
+
+    <div class="highlight">
+        <strong>Python · SQL</strong>
+        <span>Análisis y desarrollo</span>
+    </div>
+
+    <div class="highlight">
+        <strong>Power BI · Looker</strong>
+        <span>Inteligencia de negocios</span>
+    </div>
+
+</div>
+
+</div>
+
+<!-- =========================================
+     ESTADÍSTICAS PROFESIONALES
+========================================= -->
+
+<section class="estadisticas" aria-label="Indicadores profesionales">
+
+<div class="container estadisticas-grid">
+
+    <div class="stat-card">
+
+        <span class="stat-num">98%</span>
+
+        <p>
+            Evaluación de desempeño en CCA
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <span class="stat-num">~15%</span>
+
+        <p>
+            Reducción de mermas en JCA Ingeniería
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <span class="stat-num">2</span>
+
+        <p>
+            Másteres en EUDE Business School
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <span class="stat-num">4</span>
+
+        <p>
+            Idiomas: español, inglés,
+            francés y creole
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- =========================================
+     SOBRE MÍ
+========================================= -->
+
+<section id="sobre-mi">
+
+<div class="container about-grid">
+
+    <div class="about-card">
+
+        <div class="big">01</div>
+
+        <div>
+
+            <h3>
+                Perfil analítico y orientado a procesos
+            </h3>
+
+            <p>
+                Conecto las necesidades operativas
+                con información, tecnología
+                y mejora continua.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="about-copy">
+
+        <div class="kicker">
+            Sobre mí
+        </div>
+
+        <h2>
+            Hola, soy Claudyson.
+        </h2>
+
+        <p>
+            Soy Ingeniero en Administración de Empresas,
+            con mención en Finanzas, y he complementado
+            mi formación con estudios de posgrado
+            en Finanzas y Dirección Financiera
+            y Business Intelligence y Big Data Analytics,
+            además de especialización en ciberseguridad
+            y ciencia de datos.
+        </p>
+
+        <p>
+            Me desempeñé en Centro de Compensación
+            Automatizado (CCA), monitoreando operaciones
+            financieras, gestionando incidencias
+            y apoyando la continuidad operacional.
+
+            Anteriormente, participé en actividades
+            de análisis de datos en Falabella Tecnología
+            y coordinación de equipos en
+            JCA Ingeniería Eléctrica Ltda.
+        </p>
+
+        <p>
+            Mi objetivo es aportar en equipos que busquen
+            fortalecer sus operaciones, convertir datos
+            en información útil, gestionar riesgos
+            y automatizar tareas mediante soluciones
+            prácticas y medibles.
+        </p>
+
+        <div class="tags">
+
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Power BI</span>
+	    <span class="tag">Tableau</span>
+            <span class="tag">Looker</span>
+            <span class="tag">BigQuery</span>
+            <span class="tag">Django</span>
+            <span class="tag">Excel</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Ciberseguridad</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- =========================================
+     ÁREAS PROFESIONALES
+========================================= -->
+
+<section class="areas" id="areas">
+
+<div class="container">
+
+    <div class="section-head">
+
+        <h2>
+            Áreas en las que puedo aportar
+        </h2>
+
+        <p>
+            Un perfil transversal que combina gestión,
+            análisis y tecnología, con foco en resultados
+            operacionales y de negocio.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+
+            <div class="card-icon">⚙️</div>
+
+            <h3>
+                Operaciones TI y automatización
+            </h3>
+
+            <p>
+                Gestión de incidentes,
+                continuidad operacional,
+                coordinación con áreas internas
+                y proveedores, monitoreo
+                y mejora de procesos.
+            </p>
+
+            <ul>
+                <li>Seguimiento de incidentes y recurrencias</li>
+                <li>Documentación y control operacional</li>
+                <li>Automatización con Python y herramientas low-code</li>
+            </ul>
+
+        </article>
+
+        <article class="card">
+
+            <div class="card-icon">📊</div>
+
+            <h3>
+                Datos y Business Intelligence
+            </h3>
+
+            <p>
+                Preparación, análisis y visualización
+                de datos para generar indicadores,
+                reportes y apoyar decisiones.
+            </p>
+
+            <ul>
+                <li>SQL, PostgreSQL y Excel / Power Query</li>
+                <li>Power BI, Looker y Tableau</li>
+                <li>Python, Pandas, NumPy y Matplotlib</li>
+            </ul>
+
+        </article>
+
+        <article class="card">
+
+            <div class="card-icon">🛡️</div>
+
+            <h3>
+                Ciberseguridad y riesgo tecnológico
+            </h3>
+
+            <p>
+                Formación en protección de información,
+                evaluación de riesgos,
+                gestión de incidentes
+                y buenas prácticas de seguridad.
+            </p>
+
+            <ul>
+                <li>Fundamentos de ciberseguridad</li>
+                <li>Gestión de riesgos y controles</li>
+                <li>Continuidad y respuesta ante incidentes</li>
+            </ul>
+
+        </article>
+
+        <article class="card">
+
+            <div class="card-icon">💹</div>
+
+            <h3>
+                Finanzas y análisis de negocio
+            </h3>
+
+            <p>
+                Análisis financiero y de gestión,
+                interpretación de indicadores
+                y utilización de datos
+                para comprender el desempeño del negocio.
+            </p>
+
+            <ul>
+                <li>Análisis de estados financieros</li>
+                <li>Flujo de caja y reportes de gestión</li>
+                <li>Evaluación y seguimiento de riesgos</li>
+            </ul>
+
+        </article>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- =========================================
+     PROYECTOS
+========================================= -->
+
+<section id="proyectos">
+
+<div class="container">
+
+    <div class="section-head">
+
+        <div class="kicker">
+            Trabajo aplicado
+        </div>
+
+        <h2>
+            Proyectos destacados
+        </h2>
+
+        <p>
+            Iniciativas y casos prácticos que reflejan
+            mis intereses técnicos.
+
+            Los proyectos personales o demostrativos
+            se identifican como tales.
+        </p>
+
+    </div>
+
+    <div class="projects-grid">
+
+        <article class="project">
+
+            <div class="project-top"></div>
+
+            <div class="project-body">
+
+                <div class="project-type">
+                    Automatización · Excel VBA
+                </div>
+
+                <h3>
+                    Procesamiento y clasificación de archivos TXT
+                </h3>
+
+                <p>
+                    Diseño de una solución para importar
+                    registros de texto, interpretar campos
+                    de posición fija, clasificar eventos
+                    por institución y franja horaria,
+                    y generar hojas de análisis y resumen.
+                </p>
+
+                <div class="tags">
+                    <span class="tag">Excel VBA</span>
+                    <span class="tag">Automatización</span>
+                    <span class="tag">Análisis operacional</span>
+                </div>
+
+                <span class="status">
+                    Proyecto práctico
+                </span>
+
+            </div>
+
+        </article>
+
+        <article class="project">
+
+            <div class="project-top"></div>
+
+            <div class="project-body">
+
+                <div class="project-type">
+                    Desarrollo web · Python
+                </div>
+
+                <h3>
+                    Aplicación web de gestión con Django
+                </h3>
+
+                <p>
+                    Desarrollo de aplicaciones web
+                    con Django y PostgreSQL,
+                    estructurando modelos, vistas
+                    y funcionalidades para administrar
+                    información y procesos de negocio.
+                </p>
+
+                <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">Django</span>
+                    <span class="tag">PostgreSQL</span>
+                    <span class="tag">Bootstrap</span>
+                </div>
+
+                <span class="status">
+                    Proyecto de portafolio
+                </span>
+
+            </div>
+
+        </article>
+
+        <article class="project">
+
+            <div class="project-top"></div>
+
+            <div class="project-body">
+
+                <div class="project-type">
+                    Business Intelligence · Datos
+                </div>
+
+                <h3>
+                    Análisis y visualización de indicadores
+                </h3>
+
+                <p>
+                    Propuesta de flujo analítico
+                    desde la preparación y validación
+                    de datos hasta la construcción
+                    de indicadores y reportes
+                    para facilitar el seguimiento
+                    de resultados.
+                </p>
+
+                <div class="tags">
+                    <span class="tag">SQL</span>
+                    <span class="tag">Power BI</span>
+                    <span class="tag">Power Query</span>
+                    <span class="tag">Python</span>
+                </div>
+
+                <span class="status">
+                    Caso demostrativo por documentar
+                </span>
+
+            </div>
+
+        </article>
+
+        <article class="project">
+
+            <div class="project-top"></div>
+
+            <div class="project-body">
+
+                <div class="project-type">
+                    Ciberseguridad · Riesgo
+                </div>
+
+                <h3>
+                    Evaluación de riesgos y controles
+                </h3>
+
+                <p>
+                    Caso de estudio orientado
+                    a identificar activos,
+                    amenazas y vulnerabilidades,
+                    valorar riesgos y proponer
+                    controles y acciones de mitigación.
+                </p>
+
+                <div class="tags">
+                    <span class="tag">Riesgo TI</span>
+                    <span class="tag">STRIDE</span>
+                    <span class="tag">Controles</span>
+                    <span class="tag">Continuidad</span>
+                </div>
+
+                <span class="status">
+                    Caso de estudio
+                </span>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- =========================================
+     EXPERIENCIA PROFESIONAL
+========================================= -->
+
+<section class="experience" id="experiencia">
+
+<div class="container">
+
+    <div class="section-head">
+
+        <div class="kicker">
+            Trayectoria
+        </div>
+
+        <h2>
+            Experiencia profesional
+        </h2>
+
+        <p>
+            Experiencia en operación de sistemas,
+            análisis de información y gestión operacional.
+        </p>
+
+    </div>
+
+    <div class="timeline">
+
+        <article class="timeline-item">
+
+            <div class="date">
+                Jul. 2023 – Octubre 2026
+            </div>
+
+            <div>
+
+                <h3>
+                    Operador de Sistemas Computacionales
+                </h3>
+
+                <div class="company">
+                    CCA S.A. · Región Metropolitana, Chile
+                </div>
+
+                <ul>
+
+                    <li>
+                        Coordinación con áreas internas
+                        para gestionar incidentes
+                        y fallas de alcance masivo.
+                    </li>
+
+                    <li>
+                        Seguimiento y análisis
+                        de incidentes recurrentes.
+                    </li>
+
+                    <li>
+                        Verificación del funcionamiento
+                        de plataformas de monitoreo
+                        y comunicación de anomalías.
+                    </li>
+
+                    <li>
+                        Gestión de solicitudes
+                        y apoyo a clientes.
+                    </li>
+
+                    <li>
+                        Control, ejecución y almacenamiento
+                        de respaldos para contingencias.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </article>
+
+	<article class="timeline-item">
+
+            <div class="date">
+                Ene. 2023 – Mar. 2023
+            </div>
+
+            <div>
+
+                <h3>
+                    Data Analyst Junior.
+                </h3>
+
+                <div class="company">
+                    Falabella Tecnología Corporativa · Chile
+                </div>
+
+                <ul>
+
+                    <li>
+                        Apoyo en la planificación
+                        y organización semanal
+                        de actividades de análisis.
+                    </li>
+
+                    <li>
+                        Elaboración de dashboards
+                        y presentaciones
+                        para comunicar información.
+                    </li>
+
+                    <li>
+                        Documentación de casos
+                        de uso de Looker
+                        para reportería.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </article>
+
+
+        <article class="timeline-item">
+
+            <div class="date">
+                Nov. 2020 – Dic. 2022
+            </div>
+
+            <div>
+
+                <h3>
+                    Electricista Coordinador
+                </h3>
+
+                <div class="company">
+                    JCA Ingeniería Eléctrica Ltda.
+                </div>
+
+                <ul>
+
+                    <li>
+                        Coordinación de equipos y contratistas y 			seguimiento de actividades de proyectos.
+                    </li>
+
+                    <li>
+                        Apoyo en estimación de materiales y supervisión 			de trabajos con foco en seguridad.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- =========================================
+     FORMACIÓN
+========================================= -->
+
+<section id="formacion">
+
+<div class="container">
+
+    <div class="section-head">
+
+        <div class="kicker">
+            Formación
+        </div>
+
+        <h2>
+            Educación y certificaciones
+        </h2>
+
+        <p>
+            Formación multidisciplinaria
+            en gestión, finanzas,
+            datos y seguridad de la información.
+        </p>
+
+    </div>
+
+    <div class="education-grid">
+
+	<div class="card">
+	     <h3>Estudios</h3>
+
+	     <p>Máster en Finanzas y Dirección Financiera, EUDE (2025)	     <br>Máster en Business Intelligence y Big Data Analytics, 	     EUDE (2024)<br>Ingeniería en Administración de Empresas 	     Mención Gestión en Finanzas, 	     UDP (2023)</p>
+	</div>
+
+	<div class="card">
+	     <h3>Diplomados y bootcamp</h3>
+	     <p>Ciberseguridad y Ciberdefensa, U. Autónoma (2025)<br>	     Python and Data Science, U. Autónoma (2024)<br>Desarrollo 	     de Aplicaciones Full Stack Python, Talento Digital (2025) 	     </p>
+	</div>
+
+	<div class="card">
+	     <h3>Certificaciones Google (2026)</h3>
+	     <p>Cybersecurity Certificate<br>AI Essentials<br>Prompting 	     Essentials</p>
+	</div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- =========================================
+     CONTACTO
+========================================= -->
+
+<section class="contact" id="contacto">
+
+<div class="container contact-inner">
+
+    <div>
+
+        <div class="eyebrow">
+            Contacto profesional
+        </div>
+
+        <h2>
+            Conversemos sobre cómo puedo
+            aportar a tu equipo.
+        </h2>
+
+        <p>
+            Estoy interesado en oportunidades
+            de analista en operaciones TI,
+            datos y BI, ciberseguridad y finanzas,
+            especialmente en funciones donde pueda
+            combinar análisis, tecnología
+            y mejora continua.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="mailto:cladjys@gmail.com">
+                ✉️ cladjys@gmail.com
+            </a>
+
+            <a
+                href="https://www.linkedin.com/in/claudyson"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                ↗ linkedin.com/in/claudyson
+
+            </a>
+
+	    <a href="https://github.com/Clouisjean" target="_blank" 	    rel="noopener noreferrer">GitHub ↗
+	    </a>
+
+        </div>
+
+    </div>
+
+    <div class="contact-note">
+
+        <h3>
+            Disponibilidad para conversar
+        </h3>
+
+        <p>
+            Para oportunidades laborales,
+            colaboración en proyectos
+            o consultas profesionales,
+            puedes escribirme directamente
+            por correo o conectar conmigo
+            en LinkedIn.
+        </p>
+
+        <a
+            class="btn btn-primary"
+            href="mailto:cladjys@gmail.com?subject=Contacto%20profesional">
+
+            Enviar correo
+
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+<div class="container footer-inner">
+
+    <span>
+        © 2026 Claudyson Louis Jean.
+        Portafolio profesional.
+    </span>
+
+    <span>
+        Operaciones TI · Datos ·
+        Ciberseguridad · Finanzas
+    </span>
+
+</div>
+
+</footer>
+
+<!-- =========================================
+     JAVASCRIPT DEL MENÚ
+========================================= -->
+
+<script>
+
+const menuBtn = document.getElementById("menuBtn");
+
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+
+    const open = navLinks.classList.toggle("open");
+
+    menuBtn.setAttribute("aria-expanded", String(open));
+
+    menuBtn.setAttribute(
+        "aria-label",
+        open ? "Cerrar menú" : "Abrir menú"
+    );
+
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navLinks.classList.remove("open");
+
+        menuBtn.setAttribute("aria-expanded", "false");
+
+        menuBtn.setAttribute("aria-label", "Abrir menú");
+
+    });
+
+});
+
+</script>
+
 </body>
 </html>
